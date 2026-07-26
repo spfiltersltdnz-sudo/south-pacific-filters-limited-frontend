@@ -128,18 +128,22 @@ function Home() {
                   Engineered for precision and built to withstand the most demanding environments. We provide comprehensive filtration systems for air, liquid, and gas applications.
                 </p>
                 <div className="flex flex-wrap gap-4 pt-2 items-center justify-center">
+                  <a href="/products">
                   <button
                     className="btn btn--primary uppercase text-[14px] leading-5 tracking-[0.02em] font-medium px-10 py-4 rounded-sm shadow-none"
                     style={{ fontFamily: "'JetBrains Mono', monospace" }}
                   >
                     View Products
                   </button>
+                  </a>
+                  <a href="#catalogue">
                   <button
                     className="btn btn--secondary-on-dark uppercase text-[14px] leading-5 tracking-[0.02em] font-medium px-10 py-4 rounded-sm shadow-none"
                     style={{ fontFamily: "'JetBrains Mono', monospace" }}
                   >
                     Technical Specs
                   </button>
+                  </a>
                 </div>
               </div>
             </div>
@@ -367,7 +371,7 @@ function Home() {
                       className="inline-flex text-[12px] leading-4 font-medium text-emerald-700 hover:text-emerald-800 transition-colors no-underline tracking-[0.02em]"
                       style={{ fontFamily: "'JetBrains Mono', monospace" }}
                     >
-                      info@southpacificfilters.com
+                      admin@spfilters.co.nz
                     </a>
                   </div>
 
@@ -394,7 +398,7 @@ function Home() {
                       className="inline-flex text-[12px] leading-4 font-medium text-emerald-700 hover:text-emerald-800 transition-colors no-underline tracking-[0.02em]"
                       style={{ fontFamily: "'JetBrains Mono', monospace" }}
                     >
-                      +679 330 1234
+                      +64 290 4339 691
                     </a>
                   </div>
                 </div>
