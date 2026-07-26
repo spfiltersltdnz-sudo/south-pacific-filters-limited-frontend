@@ -4,6 +4,7 @@ import Navbar from '../components/Navbar'
 import Footer from '../components/Footer'
 import Certification from '../components/Certification'
 import heroVideo from '../assets/Air_Purifier_Cropped_3m05s.mp4'
+import aboutUsImage from '../assets/about-us.png'
 
 function Home() {
   const [heroScrollY, setHeroScrollY] = useState(0)
@@ -189,8 +190,8 @@ function Home() {
             <div className="md:col-span-7 relative">
               <div className="absolute -inset-4 border border-(--color-text-inverse) opacity-10 translate-x-4 translate-y-4"></div>
               <img
-                className="relative z-10 w-full h-auto object-cover grayscale border border-(--color-border-subtle) aspect-video rounded-sm"
-                src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=2070&auto=format&fit=crop"
+                className="relative z-10 w-full h-auto object-cover border border-(--color-border-subtle) aspect-video rounded-sm"
+                src={aboutUsImage}
                 alt="Industrial Filtration Facility"
               />
             </div>
