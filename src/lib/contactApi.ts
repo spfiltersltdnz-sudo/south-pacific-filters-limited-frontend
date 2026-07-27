@@ -28,7 +28,15 @@ export type ContactResponse = ContactSuccessResponse | ContactErrorResponse
 
 function getApiBase(): string {
   const base = import.meta.env.VITE_API_BASE_URL as string | undefined
-  if (!base || base.trim() === '') return ''
+  if (!base || base.trim() === '') {
+    // In production, we MUST have an API base URL
+    if (import.meta.env.PROD) {
+      console.error('VITE_API_BASE_URL is not set in production!')
+      throw new Error('Contact service configuration error. Please try again later.')
+    }
+    // In development, use relative path (Vite proxy handles it)
+    return ''
+  }
   return base.replace(/\/$/, '')
 }
 
@@ -63,7 +71,7 @@ export async function submitContactForm(
   }
 
   if (!res.ok || !data.success) {
-    const err = data && !data.success ? data : null
+    const err = data && !data.success ? data as ContactErrorResponse : null
 
     // CORS / origin blocks often surface as opaque failures or 403 without JSON
     if (res.status === 403) {
