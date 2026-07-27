@@ -3,6 +3,7 @@ import { ArrowRight } from 'lucide-react'
 import Navbar from '../components/Navbar'
 import Footer from '../components/Footer'
 import Certification from '../components/Certification'
+import ContactForm from '../components/ContactForm'
 import heroVideo from '../assets/Air_Purifier_Cropped_3m05s.mp4'
 
 function Home() {
@@ -256,93 +257,8 @@ function Home() {
 
             {/* Form and Contact Info Grid */}
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 max-w-6xl mx-auto">
-              {/* Left Side - Contact Form */}
-              <div className="bg-white border border-slate-200 rounded-sm p-8 shadow-sm">
-                <form className="space-y-5">
-                  <div>
-                    <label 
-                      htmlFor="contact-name" 
-                      className="block text-[12px] leading-4 font-medium text-(--color-text-secondary) mb-1.5 uppercase tracking-[0.02em]"
-                      style={{ fontFamily: "'JetBrains Mono', monospace" }}
-                    >
-                      Name <span className="text-red-500">*</span>
-                    </label>
-                    <input
-                      type="text"
-                      id="contact-name"
-                      name="name"
-                      required
-                      className="w-full px-3 py-3 min-h-11 border border-slate-300 rounded-sm text-[14px] leading-5 text-(--color-text-secondary) bg-white focus:border-emerald-600 focus:outline-none focus:ring-2 focus:ring-emerald-600/20 transition-colors"
-                      placeholder="Your full name"
-                      style={{ fontFamily: "'Inter', sans-serif" }}
-                    />
-                  </div>
-
-                  <div>
-                    <label 
-                      htmlFor="contact-email" 
-                      className="block text-[12px] leading-4 font-medium text-(--color-text-secondary) mb-1.5 uppercase tracking-[0.02em]"
-                      style={{ fontFamily: "'JetBrains Mono', monospace" }}
-                    >
-                      Email <span className="text-red-500">*</span>
-                    </label>
-                    <input
-                      type="email"
-                      id="contact-email"
-                      name="email"
-                      required
-                      className="w-full px-3 py-3 min-h-11 border border-slate-300 rounded-sm text-[14px] leading-5 text-(--color-text-secondary) bg-white focus:border-emerald-600 focus:outline-none focus:ring-2 focus:ring-emerald-600/20 transition-colors"
-                      placeholder="your.email@company.com"
-                      style={{ fontFamily: "'Inter', sans-serif" }}
-                    />
-                  </div>
-
-                  <div>
-                    <label 
-                      htmlFor="contact-phone" 
-                      className="block text-[12px] leading-4 font-medium text-(--color-text-secondary) mb-1.5 uppercase tracking-[0.02em]"
-                      style={{ fontFamily: "'JetBrains Mono', monospace" }}
-                    >
-                      Phone Number
-                    </label>
-                    <input
-                      type="tel"
-                      id="contact-phone"
-                      name="phone"
-                      className="w-full px-3 py-3 min-h-11 border border-slate-300 rounded-sm text-[14px] leading-5 text-(--color-text-secondary) bg-white focus:border-emerald-600 focus:outline-none focus:ring-2 focus:ring-emerald-600/20 transition-colors"
-                      placeholder="+679 XXX XXXX"
-                      style={{ fontFamily: "'Inter', sans-serif" }}
-                    />
-                  </div>
-
-                  <div>
-                    <label 
-                      htmlFor="contact-message" 
-                      className="block text-[12px] leading-4 font-medium text-(--color-text-secondary) mb-1.5 uppercase tracking-[0.02em]"
-                      style={{ fontFamily: "'JetBrains Mono', monospace" }}
-                    >
-                      Message <span className="text-red-500">*</span>
-                    </label>
-                    <textarea
-                      id="contact-message"
-                      name="message"
-                      rows={4}
-                      required
-                      className="w-full px-3 py-3 min-h-30 border border-slate-300 rounded-sm text-[14px] leading-5 text-(--color-text-secondary) bg-white focus:border-emerald-600 focus:outline-none focus:ring-2 focus:ring-emerald-600/20 transition-colors resize-none"
-                      placeholder="Tell us about your filtration requirements..."
-                      style={{ fontFamily: "'Inter', sans-serif" }}
-                    />
-                  </div>
-
-                  <button
-                    type="submit"
-                    className="w-full btn btn--primary uppercase text-[12px] leading-4 tracking-[0.02em] font-medium px-8 py-3 rounded-sm shadow-none"
-                    style={{ fontFamily: "'JetBrains Mono', monospace" }}
-                  >
-                    Send Message
-                  </button>
-                </form>
-              </div>
+              {/* Left Side - Contact Form (Brevo via backend API) */}
+              <ContactForm />
 
               {/* Right Side - Contact Information */}
               <div className="flex flex-col gap-5">
