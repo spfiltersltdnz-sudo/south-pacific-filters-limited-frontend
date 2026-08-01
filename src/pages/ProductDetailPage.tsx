@@ -45,7 +45,7 @@ function ProductDetailPage() {
 
       <main id="main-content">
         {/* Breadcrumb */}
-        <section className="py-4 px-(--space-4) md:px-(--space-6) bg-(--color-surface-base) border-b border-(--color-border-subtle)">
+        <section className="py-4 px-(--space-4) md:px-(--space-6) bg-(--color-surface-base) border-b border-(--color-border-subtle) mt-6">
           <div className="max-w-7xl mx-auto">
             <nav aria-label="Breadcrumb">
               <ol className="flex items-center gap-2 text-[14px] leading-5" style={{ fontFamily: "'Inter', sans-serif" }}>
