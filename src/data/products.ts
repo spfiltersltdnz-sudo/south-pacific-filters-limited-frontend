@@ -24,7 +24,7 @@ import pbSeries from '../assets/hepa-filters/pb-series.png';
 
 // Panel Filters
 import vPleatPanel from '../assets/panel-filters/v-pleat-panel.png';
-import disposablePanel from '../assets/panel-filters/disposable-panel-filters.jpg';
+import disposablePanel from '../assets/panel-filters/disposable-panel-filters.png';
 import flatPanel from '../assets/panel-filters/flat-panel.png';
 import aquapleatPanel from '../assets/panel-filters/aquapleat-panel.webp';
 import minipleatPanel from '../assets/panel-filters/minipleat-panel.png';
